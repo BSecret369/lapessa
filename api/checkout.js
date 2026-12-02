@@ -8,20 +8,6 @@ const CATALOGO = {
   'cocina':     { nombre: 'La cocina de la abuela', detalle: '24 piezas grandes', precio: 2495, img: 'cocina.jpg' },
   'mercado':    { nombre: 'El mercado del pueblo',  detalle: '96 piezas',          precio: 2995, img: 'mercado.jpg' },
   'nochebuena': { nombre: 'La Nochebuena',          detalle: '96 piezas',          precio: 2995, img: 'nochebuena.jpg' },
-  'hilo':       { nombre: 'Hilo y aguja',           detalle: '24 piezas grandes · Preventa, envío antes del 17 dic.', precio: 2495, img: 'costurera.jpg' },
-  'fresco':     { nombre: 'Tomando el fresco',      detalle: '24 piezas grandes · Preventa, envío antes del 17 dic.', precio: 2495, img: 'fresco.jpg' },
-  'playa':      { nombre: 'Un día de playa',        detalle: '24 piezas grandes · Preventa, envío antes del 17 dic.', precio: 2495, img: 'playa.jpg' },
-  'corral':     { nombre: 'El corral',              detalle: '24 piezas grandes · Preventa, envío antes del 17 dic.', precio: 2495, img: 'corral.jpg' },
-  'pescador':   { nombre: 'El pescador',            detalle: '24 piezas grandes · Preventa, envío antes del 17 dic.', precio: 2495, img: 'pescador.jpg' },
-  'mesa': { nombre: 'Christmas Table', detalle: 'Eurographics · 1000 piezas · Bajo pedido, envío en 7–10 días', precio: 2795, img: 'regalos/mesa.jpg', pedido: true },
-  'hygge': { nombre: 'Hygge Holidays', detalle: 'Penny Puzzles · 1000 piezas · Bajo pedido, envío en 7–10 días', precio: 2795, img: 'regalos/hygge.jpg', pedido: true },
-  'arbol': { nombre: 'Árbol de Navidad', detalle: 'Eurographics · 550 piezas · Bajo pedido, envío en 7–10 días', precio: 2595, img: 'regalos/arbol.jpg', pedido: true },
-  'jengibre3d': { nombre: 'Casita de jengibre 3D', detalle: 'Eurographics · 302 piezas · Bajo pedido, envío en 7–10 días', precio: 2695, img: 'regalos/jengibre3d.jpg', pedido: true },
-  'taller3d': { nombre: 'Taller de Papá Noel 3D', detalle: 'Eurographics · 323 piezas · Bajo pedido, envío en 7–10 días', precio: 2695, img: 'regalos/taller3d.jpg', pedido: true },
-  'tienda': { nombre: 'The Christmas Shop', detalle: 'Eurographics · 1000 piezas · Bajo pedido, envío en 7–10 días', precio: 2195, img: 'regalos/tienda.jpg', pedido: true },
-  'paris': { nombre: 'Nochebuena en París', detalle: 'Eurographics · 1000 piezas · Bajo pedido, envío en 7–10 días', precio: 2195, img: 'regalos/paris.jpg', pedido: true },
-  'granja': { nombre: 'Navidad en la granja', detalle: 'Cobble Hill · 1000 piezas · Bajo pedido, envío en 7–10 días', precio: 2195, img: 'regalos/granja.jpg', pedido: true },
-  'hogar': { nombre: 'Navidad junto al hogar', detalle: 'Eurographics · 500 piezas grandes · Bajo pedido, envío en 7–10 días', precio: 1995, img: 'regalos/hogar.jpg', pedido: true },
 };
 
 const ENVIO = 495;          // 4,95 € a península
