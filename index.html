@@ -192,7 +192,6 @@ footer .mail{font-weight:800;color:var(--ink);user-select:all}
 .info .vid{font-weight:800;color:var(--tomato)}
 .info .buy{margin-top:8px}
 @media (max-width:760px){.ficha{grid-template-columns:minmax(0,1fr)}.info{padding:20px}}
-/* regalos de otras marcas */
 .toys .card img{object-fit:contain;background:#fff;padding:12px}
 .tag.order{color:var(--muted)}
 .m2{font-size:.95rem;color:var(--ink)}
@@ -250,7 +249,6 @@ header .bar{flex-wrap:nowrap}
     <a class="logo" href="#inicio" aria-label="La Pessa, inicio"><img src="img/logo.svg" alt="La Pessa" width="618" height="390" style="height:72px;width:auto"> <small>Puzzles para recordar</small></a>
     <nav class="nav" aria-label="Secciones">
       <a href="#navidad">Navidad</a>
-      <a href="#regalos">Regalos</a>
       <a href="#coleccion">Exclusivos</a>
       <a href="#para-quien">Para quién</a>
       <a href="#caja">La caja</a>
@@ -263,7 +261,7 @@ header .bar{flex-wrap:nowrap}
   </div>
 </header>
 
-<div class="notice"><p class="wrap">Preventa cerrada · gracias a todas las personas que habéis reservado. Las escenas disponibles se envían en 24–48 h. Para Navidad, pide antes del 18 de diciembre</p></div>
+<div class="notice"><p class="wrap">Para Navidad: La Nochebuena, La cocina de la abuela y El mercado del pueblo, pidiéndolas antes del 18 de diciembre · Envío gratis desde 60 €</p></div>
 
 <main id="inicio">
   <section id="navidad" class="xmas">
@@ -282,11 +280,12 @@ header .bar{flex-wrap:nowrap}
           <li>Junta varios puzzles en el carrito: envío gratis a partir de 60 €.</li>
         </ul>
         <div class="dates">
-          <p>Preventa cerrada: las reservas hechas se envían antes del 17 de diciembre<span>Hilo y aguja, Tomando el fresco, Un día de playa, El corral y El pescador estarán disponibles muy pronto.</span></p>
-          <p style="margin-top:10px">Resto de escenas: pídelas antes del 18 de diciembre<span>La cocina de la abuela, El mercado del pueblo y La Nochebuena. Salen en 24–48 horas.</span></p>
+          <p>Llegan a tiempo para Navidad si las pides antes del 18 de diciembre<span>Solo La Nochebuena, La cocina de la abuela y El mercado del pueblo, que están listas para enviar en 24–48 horas. Las escenas nuevas no estarán a tiempo para Navidad.</span></p>
         </div>
         <div class="cta-row">
           <button type="button" class="btn btn-primary add" data-id="nochebuena" data-umami-event="Al carrito: La Nochebuena (Navidad)">Añadir La Nochebuena · 29,95 €</button>
+          <button type="button" class="btn btn-primary add" data-id="cocina" data-umami-event="Al carrito: La cocina de la abuela (Navidad)">Añadir La cocina de la abuela · 24,95 €</button>
+          <button type="button" class="btn btn-primary add" data-id="mercado" data-umami-event="Al carrito: El mercado del pueblo (Navidad)">Añadir El mercado del pueblo · 29,95 €</button>
           <a class="btn btn-ghost" href="#coleccion" data-umami-event="Navidad: ver todas">Ver todas las escenas</a>
         </div>
       </div>
@@ -314,134 +313,6 @@ header .bar{flex-wrap:nowrap}
 
 
 
-  <section id="regalos" class="toys">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow" style="color:var(--tomato)">Más regalos de Navidad</p>
-        <h2>Puzzles de Navidad que nos encantan</h2>
-        <p>Casitas 3D, latas para regalar y escenas navideñas de las mejores marcas. Ahora mismo están agotados.</p>
-      </div>
-      <div class="products">
-        <article class="card toy">
-          <img src="img/regalos/mesa.jpg" width="600" height="600" loading="lazy" alt="Christmas Table: Una mesa llena de dulces navideños, en lata para regalar.">
-          <div class="body">
-            <div class="tags"><span class="tag easy">En lata</span><span class="tag order">Agotado</span></div>
-            <h3>Christmas Table</h3>
-            <p class="specs">Eurographics · 1000 piezas</p>
-            <p class="m2">Una mesa llena de dulces navideños, en lata para regalar.</p>
-            <div class="buy">
-              <div><p class="price">27,95 €</p><p class="stock">Agotado</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Agotado</span>
-            </div>
-          </div>
-        </article>
-        <article class="card toy">
-          <img src="img/regalos/hygge.jpg" width="600" height="600" loading="lazy" alt="Hygge Holidays: Una Navidad escandinava, de las de manta y chocolate caliente.">
-          <div class="body">
-            <div class="tags"><span class="tag easy">Cozy</span><span class="tag order">Agotado</span></div>
-            <h3>Hygge Holidays</h3>
-            <p class="specs">Penny Puzzles · 1000 piezas</p>
-            <p class="m2">Una Navidad escandinava, de las de manta y chocolate caliente.</p>
-            <div class="buy">
-              <div><p class="price">27,95 €</p><p class="stock">Agotado</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Agotado</span>
-            </div>
-          </div>
-        </article>
-        <article class="card toy">
-          <img src="img/regalos/arbol.jpg" width="600" height="600" loading="lazy" alt="Árbol de Navidad: Lata con forma de árbol y póster del puzzle incluido.">
-          <div class="body">
-            <div class="tags"><span class="tag easy">En lata</span><span class="tag order">Agotado</span></div>
-            <h3>Árbol de Navidad</h3>
-            <p class="specs">Eurographics · 550 piezas</p>
-            <p class="m2">Lata con forma de árbol y póster del puzzle incluido.</p>
-            <div class="buy">
-              <div><p class="price">25,95 €</p><p class="stock">Agotado</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Agotado</span>
-            </div>
-          </div>
-        </article>
-        <article class="card toy">
-          <img src="img/regalos/jengibre3d.jpg" width="600" height="600" loading="lazy" alt="Casita de jengibre 3D: Se monta como un puzzle y queda de adorno para toda la Navidad.">
-          <div class="body">
-            <div class="tags"><span class="tag easy">3D</span><span class="tag order">Agotado</span></div>
-            <h3>Casita de jengibre 3D</h3>
-            <p class="specs">Eurographics · 302 piezas</p>
-            <p class="m2">Se monta como un puzzle y queda de adorno para toda la Navidad.</p>
-            <div class="buy">
-              <div><p class="price">26,95 €</p><p class="stock">Agotado</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Agotado</span>
-            </div>
-          </div>
-        </article>
-        <article class="card toy">
-          <img src="img/regalos/taller3d.jpg" width="600" height="600" loading="lazy" alt="Taller de Papá Noel 3D: La casita del taller de Papá Noel, para montar en familia.">
-          <div class="body">
-            <div class="tags"><span class="tag easy">3D</span><span class="tag order">Agotado</span></div>
-            <h3>Taller de Papá Noel 3D</h3>
-            <p class="specs">Eurographics · 323 piezas</p>
-            <p class="m2">La casita del taller de Papá Noel, para montar en familia.</p>
-            <div class="buy">
-              <div><p class="price">26,95 €</p><p class="stock">Agotado</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Agotado</span>
-            </div>
-          </div>
-        </article>
-        <article class="card toy">
-          <img src="img/regalos/tienda.jpg" width="600" height="600" loading="lazy" alt="The Christmas Shop: El escaparate navideño de una tienda de las de antes.">
-          <div class="body">
-            <div class="tags"><span class="tag order">Agotado</span></div>
-            <h3>The Christmas Shop</h3>
-            <p class="specs">Eurographics · 1000 piezas</p>
-            <p class="m2">El escaparate navideño de una tienda de las de antes.</p>
-            <div class="buy">
-              <div><p class="price">21,95 €</p><p class="stock">Agotado</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Agotado</span>
-            </div>
-          </div>
-        </article>
-        <article class="card toy">
-          <img src="img/regalos/paris.jpg" width="600" height="600" loading="lazy" alt="Nochebuena en París: París nevado en Nochebuena, ilustrado por Dominic Davison.">
-          <div class="body">
-            <div class="tags"><span class="tag order">Agotado</span></div>
-            <h3>Nochebuena en París</h3>
-            <p class="specs">Eurographics · 1000 piezas</p>
-            <p class="m2">París nevado en Nochebuena, ilustrado por Dominic Davison.</p>
-            <div class="buy">
-              <div><p class="price">21,95 €</p><p class="stock">Agotado</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Agotado</span>
-            </div>
-          </div>
-        </article>
-        <article class="card toy">
-          <img src="img/regalos/granja.jpg" width="600" height="600" loading="lazy" alt="Navidad en la granja: El árbol recién cortado viaja a casa en la vieja camioneta roja.">
-          <div class="body">
-            <div class="tags"><span class="tag order">Agotado</span></div>
-            <h3>Navidad en la granja</h3>
-            <p class="specs">Cobble Hill · 1000 piezas</p>
-            <p class="m2">El árbol recién cortado viaja a casa en la vieja camioneta roja.</p>
-            <div class="buy">
-              <div><p class="price">21,95 €</p><p class="stock">Agotado</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Agotado</span>
-            </div>
-          </div>
-        </article>
-        <article class="card toy">
-          <img src="img/regalos/hogar.jpg" width="600" height="600" loading="lazy" alt="Navidad junto al hogar: Chimenea, calcetines y árbol. Piezas grandes, ideal para mayores.">
-          <div class="body">
-            <div class="tags"><span class="tag easy">Piezas grandes</span><span class="tag order">Agotado</span></div>
-            <h3>Navidad junto al hogar</h3>
-            <p class="specs">Eurographics · 500 piezas grandes</p>
-            <p class="m2">Chimenea, calcetines y árbol. Piezas grandes, ideal para mayores.</p>
-            <div class="buy">
-              <div><p class="price">19,95 €</p><p class="stock">Agotado</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Agotado</span>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
 
   <div class="hule" aria-hidden="true"></div>
 
@@ -507,8 +378,8 @@ header .bar{flex-wrap:nowrap}
             <p class="specs">Carretes, tijeras y una tela de flores · 28,5 × 20 cm</p>
             <p class="ask">«¿Quién te cosía la ropa cuando eras pequeña?»</p>
             <div class="buy">
-              <div><p class="price">24,95 €</p><p class="stock pre">Muy pronto disponible</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Preventa cerrada</span>
+              <div><p class="stock pre">Muy pronto disponible</p></div>
+              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Próximamente</span>
             </div>
           </div>
         </article>
@@ -521,8 +392,8 @@ header .bar{flex-wrap:nowrap}
             <p class="specs">Sillas de enea, abanico y geranios · 28,5 × 20 cm</p>
             <p class="ask">«¿Con quién salías a tomar el fresco en verano?»</p>
             <div class="buy">
-              <div><p class="price">24,95 €</p><p class="stock pre">Muy pronto disponible</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Preventa cerrada</span>
+              <div><p class="stock pre">Muy pronto disponible</p></div>
+              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Próximamente</span>
             </div>
           </div>
         </article>
@@ -535,8 +406,8 @@ header .bar{flex-wrap:nowrap}
             <p class="specs">La sombrilla, la tortilla y el botijo · 28,5 × 20 cm</p>
             <p class="ask">«¿A qué playa ibais en verano?»</p>
             <div class="buy">
-              <div><p class="price">24,95 €</p><p class="stock pre">Muy pronto disponible</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Preventa cerrada</span>
+              <div><p class="stock pre">Muy pronto disponible</p></div>
+              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Próximamente</span>
             </div>
           </div>
         </article>
@@ -549,8 +420,8 @@ header .bar{flex-wrap:nowrap}
             <p class="specs">Gallinas, pollitos y huevos de casa · 28,5 × 20 cm</p>
             <p class="ask">«¿Teníais gallinas en casa?»</p>
             <div class="buy">
-              <div><p class="price">24,95 €</p><p class="stock pre">Muy pronto disponible</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Preventa cerrada</span>
+              <div><p class="stock pre">Muy pronto disponible</p></div>
+              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Próximamente</span>
             </div>
           </div>
         </article>
@@ -563,8 +434,8 @@ header .bar{flex-wrap:nowrap}
             <p class="specs">Las redes, la barca y el farol · 28,5 × 20 cm</p>
             <p class="ask">«¿Qué se pescaba en tu pueblo?»</p>
             <div class="buy">
-              <div><p class="price">24,95 €</p><p class="stock pre">Muy pronto disponible</p></div>
-              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Preventa cerrada</span>
+              <div><p class="stock pre">Muy pronto disponible</p></div>
+              <span class="btn" aria-disabled="true" style="opacity:.55;cursor:default">Próximamente</span>
             </div>
           </div>
         </article>
@@ -636,8 +507,7 @@ header .bar{flex-wrap:nowrap}
         <h2>Antes de pedir</h2>
       </div>
       <div class="faq">
-        <details><summary>¿Cuánto tarda en llegar?</summary><p>Los puzzles disponibles los enviamos en 24–48 horas laborables; la preventa cerró el 1 de diciembre y las reservas hechas se envían antes del 17 de diciembre. A península suele llegar en 2–4 días. Para Navidad, pide antes del 18 de diciembre.</p></details>
-        <details><summary>¿Qué quiere decir «preventa»?</summary><p>Las escenas nuevas se fabrican en una tirada corta. La preventa cerró el 1 de diciembre: gracias a todas las personas que habéis reservado. Las reservas hechas se envían antes del 17 de diciembre, a tiempo para Navidad, y te avisamos por email cuando salga. Estas escenas estarán disponibles muy pronto.</p></details>
+        <details><summary>¿Cuánto tarda en llegar?</summary><p>Los puzzles disponibles los enviamos en 24–48 horas laborables. A península suele llegar en 2–4 días. Para Navidad, La Nochebuena, La cocina de la abuela y El mercado del pueblo llegan a tiempo si las pides antes del 18 de diciembre; las escenas nuevas no estarán a tiempo.</p></details>
         <details><summary>¿Cuánto cuesta el envío?</summary><p>Envío a península: 4,95 €. Gratis a partir de 60 €. Si quieres varios puzzles, añádelos al carrito y los pagas todos juntos, con un solo envío.</p></details>
         <details><summary>¿Puedo devolverlo?</summary><p>Si llega dañado o con un defecto de fábrica, envíanos fotos a hola@lapessa.es y, una vez comprobado, te mandamos otro sin coste. Además, si compras como particular tienes 14 días desde que lo recibes para desistir de la compra; en ese caso el envío de vuelta corre a tu cargo y el puzzle debe volver sin montar y completo. <a href="desistimiento.html">Toda la información aquí</a>.</p></details>
         <details><summary>¿Puedo enviarlo directamente como regalo?</summary><p>Sí. Pon la dirección de la persona que lo recibe y escríbenos la dedicatoria: la incluimos a mano en una tarjeta.</p></details>
@@ -690,17 +560,7 @@ header .bar{flex-wrap:nowrap}
 <script>
 (function(){
   var R='img/regalos/';
-  var F={
-    jengibre3d:{g:[1,2,3,4,5,6],v:'https://youtu.be/O77IMJl8B2E',d:'Se monta en plano, como un puzzle de siempre, y luego se pega con las láminas adhesivas que trae para levantar una casita de jengibre en 3D. Mide unos 15,5 × 21 × 17,8 cm y queda de adorno toda la Navidad. Con instrucciones paso a paso. Fabricado en Alemania.'},
-    taller3d:{g:[1,2,3,4,5,6],v:'https://youtu.be/vpQvsLwFP6w',d:'La casita del taller de Papá Noel en 3D: se monta en plano como un puzzle normal y luego se levanta con las láminas adhesivas incluidas. Queda de adorno para toda la Navidad. Con instrucciones paso a paso. Fabricado en Alemania.'},
-    arbol:{g:[1,2],d:'Puzzle de 550 piezas (33 × 48 cm) que viene dentro de una lata con forma de árbol de Navidad, con un póster de la imagen para guiarte. La lata se queda de adorno o para guardar las piezas.'},
-    mesa:{g:[1],d:'1000 piezas (48 × 68 cm) con una mesa llena de galletas, chocolates y dulces navideños. Viene en una lata metálica, perfecta para regalar y para guardar el puzzle después.'},
-    hygge:{g:[1],d:'1000 piezas de Penny Puzzles, una marca de ilustraciones cozy. Una Navidad escandinava de mantas, velas y galletas recién hechas en la cocina.'},
-    tienda:{g:[1,2],d:'1000 piezas (48 × 68 cm). El escaparate de una tienda antigua en Navidad, lleno de juguetes y detalles para ir encontrando.'},
-    paris:{g:[1,2],d:'1000 piezas (48 × 68 cm), ilustrado por Dominic Davison. París nevado en Nochebuena, con la torre Eiffel al fondo y los coches de época.'},
-    granja:{g:[1,2,3],d:'1000 piezas de Cobble Hill (Canadá), con póster de la imagen incluido. La vieja camioneta roja lleva a casa el árbol recién cortado.'},
-    hogar:{g:[1,2],d:'500 piezas grandes (48 × 68 cm), más fáciles de coger y de ver. Chimenea, calcetines y árbol: ideal para montar con los mayores.'}
-  };
+  var F={};
   var $=function(i){return document.getElementById(i);}, last=null;
   function abrir(card){
     var b=card.querySelector('.add'); if(!b)return; var id=b.dataset.id, f=F[id];
